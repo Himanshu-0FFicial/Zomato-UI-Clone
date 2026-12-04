@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zomato landing page clone: discover the best food and drinks near you.">
+    <title>Zomato Clone | Discover the best food &amp; drinks</title>
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome 6 via CDN with SRI integrity hash -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+          integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+          crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- ===================== PHASE 1: HERO ===================== -->
+        <header class="hero">
+
+            <!-- Navbar -->
+            <nav class="navbar" aria-label="Main navigation">
+                <a href="#app" class="nav-app">Get the App</a>
+                <ul class="nav-links">
+                    <li><a href="#top">Investor Relations</a></li>
+                    <li><a href="#top">Add restaurant</a></li>
+                    <li><a href="#top">Log in</a></li>
+                    <li><a href="#top" class="signup">Sign up</a></li>
+                </ul>
+            </nav>
+
+            <!-- Logo, tagline and search -->
+            <div class="hero-content" id="top">
+                <img src="Images/heroSectionLogo.png" alt="Zomato logo" class="hero-logo">
+                <h1 class="tagline">Discover the best food &amp; drinks near you</h1>
+
+                <form class="search-bar" role="search" action="#" method="get">
+                    <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+                    <label for="location" class="visually-hidden">Choose your location</label>
+                    <select id="location" name="location">
+                        <option>Mumbai</option>
+                        <option>Delhi NCR</option>
+                        <option>Bengaluru</option>
+                        <option>Pune</option>
+                        <option>Hyderabad</option>
+                        <option>Chennai</option>
+                    </select>
+
+                    <span class="divider"></span>
+
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                    <label for="search" class="visually-hidden">Search for restaurant, cuisine or a dish</label>
+                    <input type="text" id="search" name="search" placeholder="Search for restaurant, cuisine or a dish">
+                </form>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- ===================== PHASE 2: SERVICE CARDS ===================== -->
+            <section class="services" aria-label="Our services">
+                <a href="#" class="service-card">
+                    <img src="Images/item1.png" alt="A plate of curry and rice on a wooden table">
+                    <div class="card-text">
+                        <h2>Order Online</h2>
+                        <p>Stay home and order to your doorstep</p>
+                    </div>
+                </a>
+                <a href="#" class="service-card">
+                    <img src="Images/item2.png" alt="A cosy restaurant interior with laid tables">
+                    <div class="card-text">
+                        <h2>Dining</h2>
+                        <p>View the city's favourite dining venues</p>
+                    </div>
+                </a>
+                <a href="#" class="service-card">
+                    <img src="Images/item3.png" alt="A crowd enjoying a nightlife event with red lights">
+                    <div class="card-text">
+                        <h2>Nightlife and Clubs</h2>
+                        <p>Explore the city's top nightlife outlets</p>
+                    </div>
+                </a>
+                <a href="#" class="service-card">
+                    <img src="Images/item4.png" alt="Two freshly baked pizzas with drinks on a table">
+                    <div class="card-text">
+                        <h2>Takeaway</h2>
+                        <p>Pick up your favourite food from nearby restaurants</p>
+                    </div>
+                </a>
+            </section>
+
+            <!-- ===================== PHASE 3: COLLECTIONS ===================== -->
+            <section class="collections" aria-labelledby="collections-heading">
+                <h2 id="collections-heading">Collections</h2>
+                <div class="collections-sub">
+                    <p>Explore curated lists of top restaurants, cafes, pubs and bars</p>
+                    <a href="#" class="all-link">All collections <i class="fa-solid fa-caret-right" aria-hidden="true"></i></a>
+                </div>
+
+                <div class="collection-cards">
+                    <a href="#" class="collection-card collection-1">
+                        <div class="overlay"></div>
+                        <p class="collection-text"><strong>Match Day Hotspots</strong><span>12 Places <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span></p>
+                    </a>
+                    <a href="#" class="collection-card collection-2">
+                        <div class="overlay"></div>
+                        <p class="collection-text"><strong>Tea &amp; Treats</strong><span>18 Places <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span></p>
+                    </a>
+                    <a href="#" class="collection-card collection-3">
+                        <div class="overlay"></div>
+                        <p class="collection-text"><strong>Newly Opened</strong><span>25 Places <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span></p>
+                    </a>
+                    <a href="#" class="collection-card collection-4">
+                        <div class="overlay"></div>
+                        <p class="collection-text"><strong>Best Brunch Spots</strong><span>15 Places <i class="fa-solid fa-caret-right" aria-hidden="true"></i></span></p>
+                    </a>
+                </div>
+            </section>
+
+            <!-- ===================== PHASE 4: GET THE APP ===================== -->
+            <section class="app" id="app" aria-labelledby="app-heading">
+                <div class="app-image">
+                    <img src="Images/mobileBanner.png" alt="Zomato app shown on two phone screens">
+                </div>
+
+                <div class="app-form">
+                    <h2 id="app-heading">Get the Zomato app</h2>
+                    <p>We will send you a link, open it on your phone to download the app</p>
+
+                    <form action="#" method="post">
+                        <div class="radio-row">
+                            <input type="radio" id="send-email" name="send-via" value="email" checked>
+                            <label for="send-email">Email</label>
+
+                            <input type="radio" id="send-phone" name="send-via" value="phone">
+                            <label for="send-phone">Phone</label>
+                        </div>
+
+                        <div class="share-row">
+                            <label for="app-email" class="visually-hidden">Email address</label>
+                            <input type="email" id="app-email" name="email" placeholder="Email" required>
+                            <button type="submit">Share App Link</button>
+                        </div>
+                    </form>
+
+                    <p class="download-label">Download app from</p>
+                    <div class="badges">
+                        <a href="#"><img src="Images/playStore.png" alt="Get it on Google Play"></a>
+                        <a href="#"><img src="Images/appleStore.png" alt="Download on the App Store"></a>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===================== PHASE 5: EXPLORE OPTIONS ===================== -->
+            <section class="explore" aria-labelledby="explore-heading">
+                <h2 id="explore-heading">Explore options near me</h2>
+
+                <label for="cuisines" class="visually-hidden">Popular cuisines near me</label>
+                <select id="cuisines" name="cuisines">
+                    <option>Popular cuisines near me</option>
+                    <option>North Indian</option>
+                    <option>Chinese</option>
+                    <option>Italian</option>
+                    <option>South Indian</option>
+                    <option>Biryani</option>
+                </select>
+
+                <label for="restaurants" class="visually-hidden">Popular restaurant types near me</label>
+                <select id="restaurants" name="restaurants">
+                    <option>Popular restaurant types near me</option>
+                    <option>Cafes</option>
+                    <option>Fine dining</option>
+                    <option>Quick bites</option>
+                    <option>Bakeries</option>
+                    <option>Pubs and bars</option>
+                </select>
+
+                <label for="cities" class="visually-hidden">Cities we deliver to</label>
+                <select id="cities" name="cities">
+                    <option>Cities we deliver to</option>
+                    <option>Mumbai</option>
+                    <option>Delhi NCR</option>
+                    <option>Bengaluru</option>
+                    <option>Pune</option>
+                    <option>Hyderabad</option>
+                </select>
+            </section>
+
+        </main>
+
+        <!-- ===================== PHASE 6: FOOTER ===================== -->
+        <footer class="footer">
+            <p>&copy; 2026 Zomato Clone. Built as a CSS learning project and not affiliated with Zomato.</p>
+        </footer>
+
+    </div>
+
+</body>
+</html>
